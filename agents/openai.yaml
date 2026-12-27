@@ -1,0 +1,4 @@
+interface:
+  display_name: "运动轨迹水印"
+  short_description: "为户外跑步、越野跑、徒步照片叠加极简 GPS 轨迹与扁宽运动数据水印"
+  default_prompt: "用 $sport-track-watermark 给这张运动照片打上轨迹和核心数据水印。"

@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "default_style": "neon-expanded",
+  "styles": [
+    {
+      "id": "neon-expanded",
+      "name": "极简荧光轨迹 · SF Pro 扁宽印章",
+      "summary": "零框线、零 Logo、轨迹只留单根平滑曲线（默认机能荧光绿 #84FF00，可选纯白 #FFFFFF），配 SF Pro Expanded 扁宽比例数字（距离 / 爬升 / 用时），按照片暗部负空间自适应落位。",
+      "demo_images": [
+        "assets/demos/neon-expanded.jpg",
+        "assets/demos/pure-white-expanded.jpg"
+      ],
+      "spec_doc": "references/style-01-neon-expanded.md",
+      "required_inputs": [
+        {
+          "key": "photo",
+          "label": "底图照片",
+          "description": "需要打水印的运动实拍原图（默认保持原画幅比例，推荐小红书 3:4 竖版）。"
+        },
+        {
+          "key": "track",
+          "label": "运动轨迹",
+          "description": "Strava / 运动 App 轨迹透明贴纸、橙色轨迹截图，或 .gpx 轨迹文件（原路折返单段轨迹即可）。"
+        },
+        {
+          "key": "metrics",
+          "label": "关键运动数据",
+          "description": "默认三项：距离（km）、海拔爬升（m）、运动时间（h:mm:ss 或 m:ss）。支持直接发多段数据截图自动相加合并，或口述数字。"
+        }
+      ],
+      "optional_params": {
+        "track_color": {
+          "default": "#84FF00",
+          "presets": {
+            "neon-green": "#84FF00",
+            "volt": "#C8FF00",
+            "white": "#FFFFFF",
+            "strava-orange": "#FC5200"
+          },
+          "description": "轨迹描边颜色，默认机能荧光绿 #84FF00"
+        },
+        "placement": {
+          "default": "auto-negative-space",
+          "description": "水印位置不固定，每次根据底图人脸、关键装备与题字主体自动寻找暗部负空间落位，也支持用户指定角落或坐标"
+        }
+      }
+    }
+  ]
+}
